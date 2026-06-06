@@ -1,0 +1,15 @@
+1;BMW;320d;2016;2.0;8500
+2;Audi;A4;2015;2.0;7900
+3;Toyota;Corolla;2018;1.8;10500
+4;Volkswagen;Golf;2017;1.6;8900
+5;Mercedes;C220;2016;2.2;11900
+6;Volvo;S60;2014;2.4;7600
+7;Ford;Focus;2018;1.5;8200
+8;Honda;Civic;2019;1.8;12500
+9;Nissan;Qashqai;2017;1.6;9800
+10;Mazda;6;2016;2.0;9300
+11;Skoda;Octavia;2018;1.6;9900
+12;Kia;Sportage;2019;1.7;13500
+13;Hyundai;i30;2017;1.6;7700
+14;Opel;Insignia;2015;2.0;6900
+15;Peugeot;308;2018;1.6;8100
